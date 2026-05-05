@@ -1,0 +1,14 @@
+{
+  "name": "roblox-script-manager",
+  "version": "1.0.0",
+  "description": "Manage multiple protected Roblox scripts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.18.0",
+    "bcrypt": "^5.1.1"
+  }
+}
